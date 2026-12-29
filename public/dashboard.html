@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Service Desk Dashboard</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<h2>ServiceDesk</h2>
+
+<ul>
+
+<li onclick="window.location.href='dashboard.html'">
+Dashboard
+</li>
+
+<li onclick="window.location.href='tickets.html'">
+My Tickets
+</li>
+
+<li onclick="window.location.href='create-ticket.html'">
+Create Ticket
+</li>
+
+<li>
+Knowledge Base
+</li>
+
+<li>
+Profile
+</li>
+
+</ul>
+
+</aside>
+
+
+<main class="content">
+
+<header>
+
+<h1>Dashboard</h1>
+
+<button>Logout</button>
+
+</header>
+
+
+<section class="welcome">
+
+<h2>Hello, User 👋</h2>
+
+<p>Track and manage your support requests here.</p>
+
+</section>
+
+
+<section class="cards">
+
+<div class="card">
+<h3>Total Tickets</h3>
+<p>25</p>
+</div>
+
+
+<div class="card">
+<h3>Open</h3>
+<p>10</p>
+</div>
+
+
+<div class="card">
+<h3>In Progress</h3>
+<p>8</p>
+</div>
+
+
+<div class="card">
+<h3>Resolved</h3>
+<p>7</p>
+</div>
+
+</section>
+
+
+
+<section class="tickets">
+
+<h2>Recent Tickets</h2>
+
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Issue</th>
+<th>Status</th>
+<th>Priority</th>
+</tr>
+
+
+<tr>
+<td>#101</td>
+<td>Password Reset</td>
+<td>Open</td>
+<td>High</td>
+</tr>
+
+
+<tr>
+<td>#102</td>
+<td>System Error</td>
+<td>In Progress</td>
+<td>Medium</td>
+</tr>
+
+
+<tr>
+<td>#103</td>
+<td>Access Request</td>
+<td>Resolved</td>
+<td>Low</td>
+</tr>
+</table>
+</section>
+
+
+</main>
+
+<button onclick="logout()">
+Logout
+</button>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
